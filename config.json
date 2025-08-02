@@ -1,0 +1,26 @@
+{
+    "addresses": {
+        "central_server": {
+            "ip": "127.0.0.1",
+            "port": 12345
+        },
+        "coordinator": {
+            "ip": "127.0.0.1",
+            "port": 12346
+        },
+        "evaluator": {
+            "ip": "127.0.0.1",
+            "port": 12347
+        }
+    },
+    "messages": {
+        "Coordinator->CentralServer:RequestContext": 1,
+        "Device->Coordinator:RequestContext": 2,
+        "Device->Coordinator:RequestConnectionInfo": 3,
+        "Evaluator->Coordinator:RequestContext": 4,
+        "Evaluator->Coordinator:RequestConnectionInfo": 5,
+        "Device->Evaluator:PublishData": 6,
+        "Evaluator->CentralServer:PublishData": 7
+    },
+    "data_packet_delay": 1000
+}
